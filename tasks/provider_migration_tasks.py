@@ -582,6 +582,10 @@ _CREDS_TO_CONFIG = {
     'lyrion':    {'url': 'LYRION_URL'},
     'mpd':       {'host': 'MPD_HOST', 'port': 'MPD_PORT', 'password': 'MPD_PASSWORD',
                   'music_directory': 'MPD_MUSIC_DIRECTORY'},
+    'music_assistant': {
+        'url': 'MUSIC_ASSISTANT_URL',
+        'token': 'MUSIC_ASSISTANT_API_TOKEN',
+    },
 }
 
 
