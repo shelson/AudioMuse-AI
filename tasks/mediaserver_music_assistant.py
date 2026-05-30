@@ -116,3 +116,50 @@ def _normalize_playlist(raw):
         "Id":   raw.get("item_id", ""),
         "Name": raw.get("name", ""),
     }
+
+# ---------------------------------------------------------------------------
+# Library browsing
+# ---------------------------------------------------------------------------
+
+def get_all_songs(user_creds=None):
+    """Fetch every track in the MA library via paginated API calls."""
+    all_tracks = []
+    offset = 0
+    while True:
+        page = _ma_request(_CMD["tracks_library"],
+                           {"limit": _PAGE_SIZE, "offset": offset})
+        if not page:
+            break
+        for raw in page:
+            all_tracks.append(_normalize_track(raw))
+        offset += _PAGE_SIZE
+    return all_tracks
+
+
+def get_recent_albums(limit):
+    """Fetch recently added albums."""
+    raw_albums = _ma_request(_CMD["albums_library"],
+                              {"limit": limit, "order_by": "date_added"})
+    return [_normalize_album(a) for a in (raw_albums or [])]
+
+
+def get_tracks_from_album(album_id, user_creds=None):
+    """Fetch all tracks for a given album."""
+    raw_tracks = _ma_request(_CMD["album_tracks"],
+                              {"item_id": album_id, "provider": "library"})
+    return [_normalize_track(t) for t in (raw_tracks or [])]
+
+
+def get_all_playlists():
+    """Fetch all playlists."""
+    raw = _ma_request(_CMD["playlists_library"])
+    return [_normalize_playlist(p) for p in (raw or [])]
+
+
+def get_playlist_by_name(playlist_name):
+    """Find a playlist by exact name match."""
+    playlists = get_all_playlists()
+    for p in playlists:
+        if p.get("Name", "") == playlist_name:
+            return p
+    return None
