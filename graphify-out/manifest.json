@@ -1,0 +1,1322 @@
+{
+  "/opt/opencode-workspace/AudioMuse-AI/app_clap_search.py": {
+    "mtime": 1780111280.6234524,
+    "ast_hash": "db1a6c1d14a242093506426a0736b876",
+    "semantic_hash": "db1a6c1d14a242093506426a0736b876"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/app_path.py": {
+    "mtime": 1780111280.6234524,
+    "ast_hash": "028c787a1a872351ba74c9a0d008f300",
+    "semantic_hash": "028c787a1a872351ba74c9a0d008f300"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/app_users.py": {
+    "mtime": 1780111280.6274526,
+    "ast_hash": "3b461ed5c2819d834abc949590cc0dfd",
+    "semantic_hash": "3b461ed5c2819d834abc949590cc0dfd"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/app_provider_migration.py": {
+    "mtime": 1780111280.6234524,
+    "ast_hash": "91c3b0d3eec9172e7ac04d600d224240",
+    "semantic_hash": "91c3b0d3eec9172e7ac04d600d224240"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/flask_app.py": {
+    "mtime": 1780111280.6274526,
+    "ast_hash": "4aaeded384172bdccb9faff5b0b2da91",
+    "semantic_hash": "4aaeded384172bdccb9faff5b0b2da91"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/app_cron.py": {
+    "mtime": 1780111280.6234524,
+    "ast_hash": "a17e88b42b52aad9a706829cd0f724df",
+    "semantic_hash": "a17e88b42b52aad9a706829cd0f724df"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/app_logging.py": {
+    "mtime": 1780111280.6234524,
+    "ast_hash": "53d8d06d5a6da5cfe340d1cd4d590be3",
+    "semantic_hash": "53d8d06d5a6da5cfe340d1cd4d590be3"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/tz_helper.py": {
+    "mtime": 1780111280.7514615,
+    "ast_hash": "64552b8da012eded46a59bb7f54f82f9",
+    "semantic_hash": "64552b8da012eded46a59bb7f54f82f9"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/rq_worker_high_priority.py": {
+    "mtime": 1780111280.6354532,
+    "ast_hash": "06aab54b9e064cc1f3dbbea352896ed0",
+    "semantic_hash": "06aab54b9e064cc1f3dbbea352896ed0"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/app_setup.py": {
+    "mtime": 1780111280.6274526,
+    "ast_hash": "c6a696b2c468e0584c97e5332045acf5",
+    "semantic_hash": "c6a696b2c468e0584c97e5332045acf5"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/app_analysis.py": {
+    "mtime": 1780111280.6234524,
+    "ast_hash": "ee8b8d9ef068b90583bc0e4fc7026ddc",
+    "semantic_hash": "ee8b8d9ef068b90583bc0e4fc7026ddc"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/config.py": {
+    "mtime": 1780111280.6274526,
+    "ast_hash": "2770b7a7ca41bbd847ef2f14a4eb4251",
+    "semantic_hash": "2770b7a7ca41bbd847ef2f14a4eb4251"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/app_alchemy.py": {
+    "mtime": 1780111280.6234524,
+    "ast_hash": "a40c6b985b18013620d33c7c7ae38137",
+    "semantic_hash": "a40c6b985b18013620d33c7c7ae38137"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/app_dashboard.py": {
+    "mtime": 1780111280.6234524,
+    "ast_hash": "8234290ee521530b268df87fe195e57c",
+    "semantic_hash": "8234290ee521530b268df87fe195e57c"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/mood_centroids_real_080_clap.json": {
+    "mtime": 1780111280.6354532,
+    "ast_hash": "94886e02ba91ebad60b70f1a0e0a891e",
+    "semantic_hash": "94886e02ba91ebad60b70f1a0e0a891e"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/app_helper.py": {
+    "mtime": 1780111280.6234524,
+    "ast_hash": "ce52d92a5c22ce4715af4ff949d4c115",
+    "semantic_hash": "ce52d92a5c22ce4715af4ff949d4c115"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/restart_listener.py": {
+    "mtime": 1780111280.6354532,
+    "ast_hash": "42ec61754a6dcc850fefb7c256b84b9f",
+    "semantic_hash": "42ec61754a6dcc850fefb7c256b84b9f"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/app_chat.py": {
+    "mtime": 1780111280.6234524,
+    "ast_hash": "a8701f41c23ba96a989f0ff171a8aea9",
+    "semantic_hash": "a8701f41c23ba96a989f0ff171a8aea9"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/restart_manager.py": {
+    "mtime": 1780111280.6354532,
+    "ast_hash": "e1093997e0c0e15fa73a1f4bf84c317e",
+    "semantic_hash": "e1093997e0c0e15fa73a1f4bf84c317e"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/app_sem_grove.py": {
+    "mtime": 1780111280.6234524,
+    "ast_hash": "951e762b5883f333ded878210f70dc03",
+    "semantic_hash": "951e762b5883f333ded878210f70dc03"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/app_map.py": {
+    "mtime": 1780111280.6234524,
+    "ast_hash": "b02bc953a174de55789f86c97aafa68d",
+    "semantic_hash": "b02bc953a174de55789f86c97aafa68d"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/app_artist_similarity.py": {
+    "mtime": 1780111280.6234524,
+    "ast_hash": "c73c4a04247c2b37944856b70832c440",
+    "semantic_hash": "c73c4a04247c2b37944856b70832c440"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/app_waveform.py": {
+    "mtime": 1780111280.6274526,
+    "ast_hash": "9d0399bb4b644f5fa0d46cd207d1745d",
+    "semantic_hash": "9d0399bb4b644f5fa0d46cd207d1745d"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/app_helper_artist.py": {
+    "mtime": 1780111280.6234524,
+    "ast_hash": "1b7f804ea1ee13b8b84f90bf963d820e",
+    "semantic_hash": "1b7f804ea1ee13b8b84f90bf963d820e"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/app_voyager.py": {
+    "mtime": 1780111280.6274526,
+    "ast_hash": "b68641b1cdf6ab9dd120d481a17a0a2b",
+    "semantic_hash": "b68641b1cdf6ab9dd120d481a17a0a2b"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/app_backup.py": {
+    "mtime": 1780111280.6234524,
+    "ast_hash": "a22aee91e80bc8a57db4765b5f0998a9",
+    "semantic_hash": "a22aee91e80bc8a57db4765b5f0998a9"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/app.py": {
+    "mtime": 1780111280.6234524,
+    "ast_hash": "4805ae019e5d0ee3183020960f2a58ca",
+    "semantic_hash": "4805ae019e5d0ee3183020960f2a58ca"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/app_sonic_fingerprint.py": {
+    "mtime": 1780111280.6274526,
+    "ast_hash": "299a864f9e1a9319dee64302b528c860",
+    "semantic_hash": "299a864f9e1a9319dee64302b528c860"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/app_auth.py": {
+    "mtime": 1780111280.6234524,
+    "ast_hash": "7f577ab80fe0fb4922fe8c4b46ad2da3",
+    "semantic_hash": "7f577ab80fe0fb4922fe8c4b46ad2da3"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/app_clustering.py": {
+    "mtime": 1780111280.6234524,
+    "ast_hash": "274df3d70bbc4ed683284311e75dc43e",
+    "semantic_hash": "274df3d70bbc4ed683284311e75dc43e"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/app_external.py": {
+    "mtime": 1780111280.6234524,
+    "ast_hash": "a476a09987ea318da7d423374e278427",
+    "semantic_hash": "a476a09987ea318da7d423374e278427"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/rq_worker.py": {
+    "mtime": 1780111280.6354532,
+    "ast_hash": "7dc3cb4cd1d8764f874ce3905ae76178",
+    "semantic_hash": "7dc3cb4cd1d8764f874ce3905ae76178"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/app_collection.py": {
+    "mtime": 1780111280.6234524,
+    "ast_hash": "9d690789990abe0f60d19abfc59620d9",
+    "semantic_hash": "9d690789990abe0f60d19abfc59620d9"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/rq_janitor.py": {
+    "mtime": 1780111280.6354532,
+    "ast_hash": "7268f97dee87c12bf9b03b4a917eab6c",
+    "semantic_hash": "7268f97dee87c12bf9b03b4a917eab6c"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/app_lyrics.py": {
+    "mtime": 1780111280.6234524,
+    "ast_hash": "5f9854529b30ebb1d89a03c66645f947",
+    "semantic_hash": "5f9854529b30ebb1d89a03c66645f947"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/test/lyrics_expected_gte_128.json": {
+    "mtime": 1780111280.6674557,
+    "ast_hash": "9d781a68ea4cbaabc3fff4fc9f4a0100",
+    "semantic_hash": "9d781a68ea4cbaabc3fff4fc9f4a0100"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/test/test_lyrics_analysis_integration.py": {
+    "mtime": 1780111280.7474613,
+    "ast_hash": "d4a16f6791868bab774a9a6bb9e7d9ef",
+    "semantic_hash": "d4a16f6791868bab774a9a6bb9e7d9ef"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/test/lyrics_expected_gte_512.json": {
+    "mtime": 1780111280.6674557,
+    "ast_hash": "2fbde0d1923539f3697c48978f44c558",
+    "semantic_hash": "2fbde0d1923539f3697c48978f44c558"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/test/test_analysis_integration.py": {
+    "mtime": 1780111280.7474613,
+    "ast_hash": "490cfa9a86abb93d0e6da8636838e1c9",
+    "semantic_hash": "490cfa9a86abb93d0e6da8636838e1c9"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/test/lyrics_expected.json": {
+    "mtime": 1780111280.6674557,
+    "ast_hash": "b92e861b2c975cef7b56cdba9f0391f4",
+    "semantic_hash": "b92e861b2c975cef7b56cdba9f0391f4"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/test/verify_onnx_embeddings.py": {
+    "mtime": 1780111280.7474613,
+    "ast_hash": "b31d99fb18da52bce5a597190e31ae6b",
+    "semantic_hash": "b31d99fb18da52bce5a597190e31ae6b"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/test/test_clap_analysis_integration.py": {
+    "mtime": 1780111280.7474613,
+    "ast_hash": "9ebf29511b40239dbee47704d510f44b",
+    "semantic_hash": "9ebf29511b40239dbee47704d510f44b"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/test/test.py": {
+    "mtime": 1780111280.7474613,
+    "ast_hash": "bbcc2584cdc93e03136857d79db812a5",
+    "semantic_hash": "bbcc2584cdc93e03136857d79db812a5"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/test/test_provider_migration_integration.py": {
+    "mtime": 1780111280.7474613,
+    "ast_hash": "85686c25e11160b692913d41583c2a0e",
+    "semantic_hash": "85686c25e11160b692913d41583c2a0e"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/test/test_gpu_status.py": {
+    "mtime": 1780111280.7474613,
+    "ast_hash": "745ffbc611739a5802457fb5b5bfbbca",
+    "semantic_hash": "745ffbc611739a5802457fb5b5bfbbca"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/deployment/docker-entrypoint.sh": {
+    "mtime": 1780111280.6274526,
+    "ast_hash": "1b57a950a8e06a0d00f522b7623a6813",
+    "semantic_hash": "1b57a950a8e06a0d00f522b7623a6813"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/query/read_bytea_embbeding.sql": {
+    "mtime": 1780111280.6354532,
+    "ast_hash": "acf2a863bfb904141a5b0ad394eef1b5",
+    "semantic_hash": "acf2a863bfb904141a5b0ad394eef1b5"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/query/read_bytea_specific_song.sql": {
+    "mtime": 1780111280.6354532,
+    "ast_hash": "6d900e825f19798b854c90324b017e1b",
+    "semantic_hash": "6d900e825f19798b854c90324b017e1b"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/query/pythorch.sh": {
+    "mtime": 1780111280.6354532,
+    "ast_hash": "112f687976d99b06a5d90353bd5bf37f",
+    "semantic_hash": "112f687976d99b06a5d90353bd5bf37f"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/query/brainstorm_real_gmm_080.py": {
+    "mtime": 1780111280.6354532,
+    "ast_hash": "366096e866fe20ce4044a103089e8e07",
+    "semantic_hash": "366096e866fe20ce4044a103089e8e07"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/query/voyager_index_data_size.sql": {
+    "mtime": 1780111280.6354532,
+    "ast_hash": "497422a99263532007aef9edee7bd05b",
+    "semantic_hash": "497422a99263532007aef9edee7bd05b"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/query/lyrics_query.sql": {
+    "mtime": 1780111280.6354532,
+    "ast_hash": "c04701d2d93bf177ef94d9fbe48561ab",
+    "semantic_hash": "c04701d2d93bf177ef94d9fbe48561ab"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/query/throwaway_lyrics_search.py": {
+    "mtime": 1780111280.6354532,
+    "ast_hash": "3eacee049e1b33087e3a26e8bf01b729",
+    "semantic_hash": "3eacee049e1b33087e3a26e8bf01b729"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/query/CLAMP3/clamp3_search_demo.py": {
+    "mtime": 1780111280.6354532,
+    "ast_hash": "40e3b8e4404b8e02752ec51139453233",
+    "semantic_hash": "40e3b8e4404b8e02752ec51139453233"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/static/setup.js": {
+    "mtime": 1780111280.659455,
+    "ast_hash": "35ce528d5cc89575e34b3f06dccd3355",
+    "semantic_hash": "35ce528d5cc89575e34b3f06dccd3355"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/static/menu.js": {
+    "mtime": 1780111280.6434538,
+    "ast_hash": "355eeb3dd6793f06fe54430c5ea3136b",
+    "semantic_hash": "355eeb3dd6793f06fe54430c5ea3136b"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/static/error_display.js": {
+    "mtime": 1780111280.6434538,
+    "ast_hash": "313b6913f3e9e66b2a4980cbc45119c9",
+    "semantic_hash": "313b6913f3e9e66b2a4980cbc45119c9"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/static/plotly-2.29.1.min.js": {
+    "mtime": 1780111280.659455,
+    "ast_hash": "3e3abfcb3ebebf76292a83f395994852",
+    "semantic_hash": "3e3abfcb3ebebf76292a83f395994852"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/static/collection_script.js": {
+    "mtime": 1780111280.6434538,
+    "ast_hash": "a195eb3dd05dd85045a5f0072cc7ad83",
+    "semantic_hash": "a195eb3dd05dd85045a5f0072cc7ad83"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/static/script.js": {
+    "mtime": 1780111280.659455,
+    "ast_hash": "8d77e16c3ab29757ed1a5d0d9b44be25",
+    "semantic_hash": "8d77e16c3ab29757ed1a5d0d9b44be25"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/static/chart.js": {
+    "mtime": 1780111280.6434538,
+    "ast_hash": "cebb3c43faf678c78d74a93b675b9283",
+    "semantic_hash": "cebb3c43faf678c78d74a93b675b9283"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/static/song_tags.js": {
+    "mtime": 1780111280.659455,
+    "ast_hash": "39eb732762259ffb5867965cda309121",
+    "semantic_hash": "39eb732762259ffb5867965cda309121"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/static/sunburst.js": {
+    "mtime": 1780111280.659455,
+    "ast_hash": "7cd93297edf6accb218c6f734459cb04",
+    "semantic_hash": "7cd93297edf6accb218c6f734459cb04"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/static/users.js": {
+    "mtime": 1780111280.659455,
+    "ast_hash": "651efc70b3b4950900dff91e27d83b68",
+    "semantic_hash": "651efc70b3b4950900dff91e27d83b68"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/scripts/onnx_export/export_whisper_to_onnx.py": {
+    "mtime": 1780111280.6394536,
+    "ast_hash": "8181b24182267638af3f8d1c87f0fde6",
+    "semantic_hash": "8181b24182267638af3f8d1c87f0fde6"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/scripts/onnx_export/run_exports.sh": {
+    "mtime": 1780111280.6394536,
+    "ast_hash": "1ca550fc8043721a270ebee461b817a1",
+    "semantic_hash": "1ca550fc8043721a270ebee461b817a1"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/scripts/onnx_export/export_gte_to_onnx.py": {
+    "mtime": 1780111280.6394536,
+    "ast_hash": "f400146754f5579e7a3cb7610915f5af",
+    "semantic_hash": "f400146754f5579e7a3cb7610915f5af"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/tests/conftest.py": {
+    "mtime": 1780111280.7474613,
+    "ast_hash": "6a1d9939ff128dc08b705c7656d6ac0b",
+    "semantic_hash": "6a1d9939ff128dc08b705c7656d6ac0b"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/tests/__init__.py": {
+    "mtime": 1780111280.7474613,
+    "ast_hash": "fb7c4d86ab6736f5b575833dde0fe969",
+    "semantic_hash": "fb7c4d86ab6736f5b575833dde0fe969"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/tests/unit/test_memory_utils.py": {
+    "mtime": 1780111280.7474613,
+    "ast_hash": "5b4c16432064a5e1a8c4a86ce3fc3098",
+    "semantic_hash": "5b4c16432064a5e1a8c4a86ce3fc3098"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/tests/unit/test_index_build_helpers.py": {
+    "mtime": 1780111280.7474613,
+    "ast_hash": "2279768a0dfab79f7a654bbb39ae4e90",
+    "semantic_hash": "2279768a0dfab79f7a654bbb39ae4e90"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/tests/unit/test_index_rebuild_integration.py": {
+    "mtime": 1780111280.7474613,
+    "ast_hash": "656022c4a22c697090feaacd1c4e8f8a",
+    "semantic_hash": "656022c4a22c697090feaacd1c4e8f8a"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/tests/unit/test_clustering.py": {
+    "mtime": 1780111280.7474613,
+    "ast_hash": "437d1ea646af8e4f1067d804047c6d43",
+    "semantic_hash": "437d1ea646af8e4f1067d804047c6d43"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/tests/unit/test_ai.py": {
+    "mtime": 1780111280.7474613,
+    "ast_hash": "e5e94f607f314a4897f708f86a4d2ce4",
+    "semantic_hash": "e5e94f607f314a4897f708f86a4d2ce4"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/tests/unit/test_sonic_fingerprint_manager.py": {
+    "mtime": 1780111280.7514615,
+    "ast_hash": "caaf00dfa717f3f95db8016af1ed04bb",
+    "semantic_hash": "caaf00dfa717f3f95db8016af1ed04bb"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/tests/unit/test_mcp_server.py": {
+    "mtime": 1780111280.7474613,
+    "ast_hash": "f8b7b6e683d8baf7ca2d3613ed459ce7",
+    "semantic_hash": "f8b7b6e683d8baf7ca2d3613ed459ce7"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/tests/unit/test_commons.py": {
+    "mtime": 1780111280.7474613,
+    "ast_hash": "573362aa59201dc38ed26ec5888d1d0a",
+    "semantic_hash": "573362aa59201dc38ed26ec5888d1d0a"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/tests/unit/test_string_sanitization.py": {
+    "mtime": 1780111280.7514615,
+    "ast_hash": "71f506d91f0db1f669d1524592608fe0",
+    "semantic_hash": "71f506d91f0db1f669d1524592608fe0"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/tests/unit/test_app_clustering.py": {
+    "mtime": 1780111280.7474613,
+    "ast_hash": "30dad893e2d7d5b0b67c8671c4f04bfe",
+    "semantic_hash": "30dad893e2d7d5b0b67c8671c4f04bfe"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/tests/unit/test_path_manager.py": {
+    "mtime": 1780111280.7474613,
+    "ast_hash": "4b531ce659ae5f77bb1b1a8a8439a6d4",
+    "semantic_hash": "4b531ce659ae5f77bb1b1a8a8439a6d4"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/tests/unit/test_provider_migration_blueprint.py": {
+    "mtime": 1780111280.7474613,
+    "ast_hash": "7d1f626bd98890bff75f8a992bcbbd1d",
+    "semantic_hash": "7d1f626bd98890bff75f8a992bcbbd1d"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/tests/unit/test_artist_metadata_codec.py": {
+    "mtime": 1780111280.7474613,
+    "ast_hash": "0d6b5f96efb72289cd6ca71bab95c9e8",
+    "semantic_hash": "0d6b5f96efb72289cd6ca71bab95c9e8"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/tests/unit/test_setup_manager.py": {
+    "mtime": 1780111280.7514615,
+    "ast_hash": "afb2e1a1e75c1d82b132f4bc4c02157b",
+    "semantic_hash": "afb2e1a1e75c1d82b132f4bc4c02157b"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/tests/unit/test_provider_migration_execute.py": {
+    "mtime": 1780111280.7514615,
+    "ast_hash": "44b9f5fc1d100c7825f456aaaabf3fd1",
+    "semantic_hash": "44b9f5fc1d100c7825f456aaaabf3fd1"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/tests/unit/test_index_rebuild_delegation.py": {
+    "mtime": 1780111280.7474613,
+    "ast_hash": "0b409daee91fc9478a6afe044ccdccb1",
+    "semantic_hash": "0b409daee91fc9478a6afe044ccdccb1"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/tests/unit/test_artist_gmm_manager.py": {
+    "mtime": 1780111280.7474613,
+    "ast_hash": "ec11a71c0a5c930cebf5716215ff59b4",
+    "semantic_hash": "ec11a71c0a5c930cebf5716215ff59b4"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/tests/unit/test_memory_cleanup.py": {
+    "mtime": 1780111280.7474613,
+    "ast_hash": "5538e54f7044b56543926f2d8ba1f0ca",
+    "semantic_hash": "5538e54f7044b56543926f2d8ba1f0ca"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/tests/unit/test_tool_plan.py": {
+    "mtime": 1780111280.7514615,
+    "ast_hash": "1002888864ff27104ed549eb2f016aff",
+    "semantic_hash": "1002888864ff27104ed549eb2f016aff"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/tests/unit/test_playlist_ordering.py": {
+    "mtime": 1780111280.7474613,
+    "ast_hash": "18a1606f207775fd877ac50497af3393",
+    "semantic_hash": "18a1606f207775fd877ac50497af3393"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/tests/unit/test_clap_text_search.py": {
+    "mtime": 1780111280.7474613,
+    "ast_hash": "3499bc294309c2f3fc11d0ecac5a79ff",
+    "semantic_hash": "3499bc294309c2f3fc11d0ecac5a79ff"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/tests/unit/test_sem_grove_manager.py": {
+    "mtime": 1780111280.7514615,
+    "ast_hash": "e55e17bdcf21bc1d7bfd048a6e6440b7",
+    "semantic_hash": "e55e17bdcf21bc1d7bfd048a6e6440b7"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/tests/unit/test_lyrics_transcriber.py": {
+    "mtime": 1780111280.7474613,
+    "ast_hash": "456f99cabfceb837391172fb0f60f707",
+    "semantic_hash": "456f99cabfceb837391172fb0f60f707"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/tests/unit/test_mediaserver.py": {
+    "mtime": 1780111280.7474613,
+    "ast_hash": "d325d785307bc35a49efef606a09bf18",
+    "semantic_hash": "d325d785307bc35a49efef606a09bf18"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/tests/unit/test_clustering_postprocessing.py": {
+    "mtime": 1780111280.7474613,
+    "ast_hash": "cee89ebc3d952fd2a930e34cf6244e2f",
+    "semantic_hash": "cee89ebc3d952fd2a930e34cf6244e2f"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/tests/unit/test_error_manager.py": {
+    "mtime": 1780111280.7474613,
+    "ast_hash": "e1b1b189228f6371573805d06054986f",
+    "semantic_hash": "e1b1b189228f6371573805d06054986f"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/tests/unit/test_clustering_helper.py": {
+    "mtime": 1780111280.7474613,
+    "ast_hash": "1351588eb204fdf0803b02decf01d20b",
+    "semantic_hash": "1351588eb204fdf0803b02decf01d20b"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/tests/unit/test_analysis.py": {
+    "mtime": 1780111280.7474613,
+    "ast_hash": "a25bfd6ba09f6eac2be120b33dfdbc58",
+    "semantic_hash": "a25bfd6ba09f6eac2be120b33dfdbc58"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/tests/unit/test_app_chat.py": {
+    "mtime": 1780111280.7474613,
+    "ast_hash": "78afeb987de405266d98e687b53aea06",
+    "semantic_hash": "78afeb987de405266d98e687b53aea06"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/tests/unit/test_app_cron.py": {
+    "mtime": 1780111280.7474613,
+    "ast_hash": "d0b17063b44d924a8978d6442fe48a28",
+    "semantic_hash": "d0b17063b44d924a8978d6442fe48a28"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/tests/unit/test_song_alchemy.py": {
+    "mtime": 1780111280.7514615,
+    "ast_hash": "d45ec48af3e3018ab106f918fa2b97ef",
+    "semantic_hash": "d45ec48af3e3018ab106f918fa2b97ef"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/tests/unit/test_provider_probe.py": {
+    "mtime": 1780111280.7514615,
+    "ast_hash": "77b72ea10a6b4c3f8bc700f66e48d281",
+    "semantic_hash": "77b72ea10a6b4c3f8bc700f66e48d281"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/tests/unit/test_voyager_manager.py": {
+    "mtime": 1780111280.7514615,
+    "ast_hash": "cff803565343410d2c28e587f0b18e76",
+    "semantic_hash": "cff803565343410d2c28e587f0b18e76"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/tests/unit/__init__.py": {
+    "mtime": 1780111280.7474613,
+    "ast_hash": "d7ed2fb73c4b87b7b91ba51f94718509",
+    "semantic_hash": "d7ed2fb73c4b87b7b91ba51f94718509"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/tests/unit/test_provider_migration_matcher.py": {
+    "mtime": 1780111280.7514615,
+    "ast_hash": "29d4f3da6da607e600852078bd660d17",
+    "semantic_hash": "29d4f3da6da607e600852078bd660d17"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/tests/unit/test_app_analysis.py": {
+    "mtime": 1780111280.7474613,
+    "ast_hash": "1257fddf7c86e8289bd77d2b4fbe20f7",
+    "semantic_hash": "1257fddf7c86e8289bd77d2b4fbe20f7"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/tasks/sem_grove_manager.py": {
+    "mtime": 1780111280.6634552,
+    "ast_hash": "9517e3845623a3ac2b232f3966d8d16a",
+    "semantic_hash": "9517e3845623a3ac2b232f3966d8d16a"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/tasks/mediaserver_navidrome.py": {
+    "mtime": 1780111280.6634552,
+    "ast_hash": "7f4c8847546409833cacbbbf0de41df1",
+    "semantic_hash": "7f4c8847546409833cacbbbf0de41df1"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/tasks/mediaserver_jellyfin.py": {
+    "mtime": 1780111280.6634552,
+    "ast_hash": "49e2c159a5f357e9e0647416ce332ec0",
+    "semantic_hash": "49e2c159a5f357e9e0647416ce332ec0"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/tasks/mediaserver_emby.py": {
+    "mtime": 1780111280.6634552,
+    "ast_hash": "c5ea82699b3937b8edf09171bf778fe6",
+    "semantic_hash": "c5ea82699b3937b8edf09171bf778fe6"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/tasks/mcp_helper.py": {
+    "mtime": 1780111280.6634552,
+    "ast_hash": "aa941ea4f771ce625e63bb377576adcb",
+    "semantic_hash": "aa941ea4f771ce625e63bb377576adcb"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/tasks/lyrics_manager.py": {
+    "mtime": 1780111280.6634552,
+    "ast_hash": "b24ae5ac3852a65b64875c636e358abc",
+    "semantic_hash": "b24ae5ac3852a65b64875c636e358abc"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/tasks/clustering.py": {
+    "mtime": 1780111280.6634552,
+    "ast_hash": "4ba9d120402efae0c3f386ff07f8d4ad",
+    "semantic_hash": "4ba9d120402efae0c3f386ff07f8d4ad"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/tasks/sonic_fingerprint_manager.py": {
+    "mtime": 1780111280.6634552,
+    "ast_hash": "da1e5cba3816190b939d5f9a6aeb4894",
+    "semantic_hash": "da1e5cba3816190b939d5f9a6aeb4894"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/tasks/clustering_helper.py": {
+    "mtime": 1780111280.6634552,
+    "ast_hash": "98dc1bc70f882b01af3b81c7b17542fb",
+    "semantic_hash": "98dc1bc70f882b01af3b81c7b17542fb"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/tasks/index_build_helpers.py": {
+    "mtime": 1780111280.6634552,
+    "ast_hash": "1cd89ffaf5ffd18be4d3ed520c06fe23",
+    "semantic_hash": "1cd89ffaf5ffd18be4d3ed520c06fe23"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/tasks/song_alchemy.py": {
+    "mtime": 1780111280.6634552,
+    "ast_hash": "f051f6dab5efbd6fb9a443be71ff3eaf",
+    "semantic_hash": "f051f6dab5efbd6fb9a443be71ff3eaf"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/tasks/analysis_helper.py": {
+    "mtime": 1780111280.659455,
+    "ast_hash": "893828d2b3a4c1a59189ce1c452cf345",
+    "semantic_hash": "893828d2b3a4c1a59189ce1c452cf345"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/tasks/mediaserver_lyrion.py": {
+    "mtime": 1780111280.6634552,
+    "ast_hash": "9066b7bc3aa68eb0a890a36ef2b97f22",
+    "semantic_hash": "9066b7bc3aa68eb0a890a36ef2b97f22"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/tasks/pocketbase.py": {
+    "mtime": 1780111280.6634552,
+    "ast_hash": "75a022b2e39976aac5e2084130c5afbc",
+    "semantic_hash": "75a022b2e39976aac5e2084130c5afbc"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/tasks/voyager_manager.py": {
+    "mtime": 1780111280.6634552,
+    "ast_hash": "f7b854657a6bc06db11a0f1b14c38b0f",
+    "semantic_hash": "f7b854657a6bc06db11a0f1b14c38b0f"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/tasks/analysis.py": {
+    "mtime": 1780111280.659455,
+    "ast_hash": "b3459ed79be5f76aae42bfe10a2f1ac6",
+    "semantic_hash": "b3459ed79be5f76aae42bfe10a2f1ac6"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/tasks/provider_migration_matcher.py": {
+    "mtime": 1780111280.6634552,
+    "ast_hash": "e4af007a91152f14d74e013e445b50c1",
+    "semantic_hash": "e4af007a91152f14d74e013e445b50c1"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/tasks/clustering_gpu.py": {
+    "mtime": 1780111280.6634552,
+    "ast_hash": "b83c216dbf1c26441050fc8d94ec7793",
+    "semantic_hash": "b83c216dbf1c26441050fc8d94ec7793"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/tasks/mediaserver_helper.py": {
+    "mtime": 1780111280.6634552,
+    "ast_hash": "fa42adc5edc89d17cc4792d694dc738b",
+    "semantic_hash": "fa42adc5edc89d17cc4792d694dc738b"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/tasks/collection_manager.py": {
+    "mtime": 1780111280.6634552,
+    "ast_hash": "f31117fd94569ceacd8877af8735a731",
+    "semantic_hash": "f31117fd94569ceacd8877af8735a731"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/tasks/commons.py": {
+    "mtime": 1780111280.6634552,
+    "ast_hash": "e096525e952728086cdcfa09ba759eec",
+    "semantic_hash": "e096525e952728086cdcfa09ba759eec"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/tasks/clustering_postprocessing.py": {
+    "mtime": 1780111280.6634552,
+    "ast_hash": "095f20ec974c8708cc087663b7ef467c",
+    "semantic_hash": "095f20ec974c8708cc087663b7ef467c"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/tasks/mediaserver.py": {
+    "mtime": 1780111280.6634552,
+    "ast_hash": "8bcd937b5bd77cc50b9be3e5d63ed6eb",
+    "semantic_hash": "8bcd937b5bd77cc50b9be3e5d63ed6eb"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/tasks/gte_warm_cache.py": {
+    "mtime": 1780111280.6634552,
+    "ast_hash": "8f903119b83c70d433dd7e52cd3dd76c",
+    "semantic_hash": "8f903119b83c70d433dd7e52cd3dd76c"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/tasks/provider_migration_tasks.py": {
+    "mtime": 1780111280.6634552,
+    "ast_hash": "f0771427afc4453690ccd3d038d5951e",
+    "semantic_hash": "f0771427afc4453690ccd3d038d5951e"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/tasks/cleaning.py": {
+    "mtime": 1780111280.659455,
+    "ast_hash": "0c49631fc7ac89f7a6ed00360fef1ebe",
+    "semantic_hash": "0c49631fc7ac89f7a6ed00360fef1ebe"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/tasks/artist_gmm_manager.py": {
+    "mtime": 1780111280.659455,
+    "ast_hash": "c988e49d4afab7dcb0463f3f38bd9e03",
+    "semantic_hash": "c988e49d4afab7dcb0463f3f38bd9e03"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/tasks/setup_manager.py": {
+    "mtime": 1780111280.6634552,
+    "ast_hash": "b506a3f730c4598a03fb5b89de036f3e",
+    "semantic_hash": "b506a3f730c4598a03fb5b89de036f3e"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/tasks/memory_utils.py": {
+    "mtime": 1780111280.6634552,
+    "ast_hash": "696c6ba1776ba71d40376078054ba80d",
+    "semantic_hash": "696c6ba1776ba71d40376078054ba80d"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/tasks/path_manager.py": {
+    "mtime": 1780111280.6634552,
+    "ast_hash": "c563e66b9060a3b7b09b5f4fe88b7511",
+    "semantic_hash": "c563e66b9060a3b7b09b5f4fe88b7511"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/tasks/clap_text_search.py": {
+    "mtime": 1780111280.659455,
+    "ast_hash": "8a46336eabdf04846ba5c7156b83a478",
+    "semantic_hash": "8a46336eabdf04846ba5c7156b83a478"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/tasks/provider_probe.py": {
+    "mtime": 1780111280.6634552,
+    "ast_hash": "4cdc9447a2bfe032e4b22096f18a966d",
+    "semantic_hash": "4cdc9447a2bfe032e4b22096f18a966d"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/tasks/query.json": {
+    "mtime": 1780111280.6634552,
+    "ast_hash": "b34b8931dd1fb031ab9dd5442ce7675e",
+    "semantic_hash": "b34b8931dd1fb031ab9dd5442ce7675e"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/tasks/playlist_ordering.py": {
+    "mtime": 1780111280.6634552,
+    "ast_hash": "fbed93fe086dc920bcc083a1da21fd91",
+    "semantic_hash": "fbed93fe086dc920bcc083a1da21fd91"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/tasks/clap_analyzer.py": {
+    "mtime": 1780111280.659455,
+    "ast_hash": "cb982438a3b91a86716501cafcc55c86",
+    "semantic_hash": "cb982438a3b91a86716501cafcc55c86"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/tasks/mediaserver_mpd.py": {
+    "mtime": 1780111280.6634552,
+    "ast_hash": "e695a092eab73086d992cb422a430872",
+    "semantic_hash": "e695a092eab73086d992cb422a430872"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/tasks/__init__.py": {
+    "mtime": 1780111280.659455,
+    "ast_hash": "b4e55bb1de1ba412f0fb7c32619b3396",
+    "semantic_hash": "b4e55bb1de1ba412f0fb7c32619b3396"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/tasks/ai/tool_impl.py": {
+    "mtime": 1780111280.659455,
+    "ast_hash": "de7e1448e323f5384b4510b7db5c7ad8",
+    "semantic_hash": "de7e1448e323f5384b4510b7db5c7ad8"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/tasks/ai/planner.py": {
+    "mtime": 1780111280.659455,
+    "ast_hash": "a83a74fb2e7e21e7aba3e4b5e6e636ea",
+    "semantic_hash": "a83a74fb2e7e21e7aba3e4b5e6e636ea"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/tasks/ai/vocab.py": {
+    "mtime": 1780111280.659455,
+    "ast_hash": "b3cc04e2b25bd3d8f79ea9989b77835e",
+    "semantic_hash": "b3cc04e2b25bd3d8f79ea9989b77835e"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/tasks/ai/prompts.py": {
+    "mtime": 1780111280.659455,
+    "ast_hash": "50a390f7e5ab21fcef1b8578933d04e5",
+    "semantic_hash": "50a390f7e5ab21fcef1b8578933d04e5"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/tasks/ai/api.py": {
+    "mtime": 1780111280.659455,
+    "ast_hash": "55747de7af2990ad3f39d386f0dcc8ef",
+    "semantic_hash": "55747de7af2990ad3f39d386f0dcc8ef"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/tasks/ai/tools.py": {
+    "mtime": 1780111280.659455,
+    "ast_hash": "b70dac169e7e0af4b54f7ece28ab5424",
+    "semantic_hash": "b70dac169e7e0af4b54f7ece28ab5424"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/tasks/ai/__init__.py": {
+    "mtime": 1780111280.659455,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/tasks/ai/providers/gemini.py": {
+    "mtime": 1780111280.659455,
+    "ast_hash": "9f2b02e461c0df98fc2f81efb985ff0a",
+    "semantic_hash": "9f2b02e461c0df98fc2f81efb985ff0a"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/tasks/ai/providers/ollama.py": {
+    "mtime": 1780111280.659455,
+    "ast_hash": "c495a43aeba1b4742e4cf88cee573c9f",
+    "semantic_hash": "c495a43aeba1b4742e4cf88cee573c9f"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/tasks/ai/providers/openai.py": {
+    "mtime": 1780111280.659455,
+    "ast_hash": "bb12cb0762a40ced377ec6099af720b6",
+    "semantic_hash": "bb12cb0762a40ced377ec6099af720b6"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/tasks/ai/providers/mistral.py": {
+    "mtime": 1780111280.659455,
+    "ast_hash": "21c0935b969482e878d664eaf231e6ea",
+    "semantic_hash": "21c0935b969482e878d664eaf231e6ea"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/tasks/ai/providers/__init__.py": {
+    "mtime": 1780111280.659455,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/error/error_dictionary.py": {
+    "mtime": 1780111280.6274526,
+    "ast_hash": "f8070ed2f5ed697949e359e6c198077f",
+    "semantic_hash": "f8070ed2f5ed697949e359e6c198077f"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/error/error_manager.py": {
+    "mtime": 1780111280.6274526,
+    "ast_hash": "ee182bb37efc281bafb27a94143ed8c1",
+    "semantic_hash": "ee182bb37efc281bafb27a94143ed8c1"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/error/__init__.py": {
+    "mtime": 1780111280.6274526,
+    "ast_hash": "56749275cae857ec3b86182ea27dc213",
+    "semantic_hash": "56749275cae857ec3b86182ea27dc213"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/lyrics/lyrics_transcriber.py": {
+    "mtime": 1780111280.6274526,
+    "ast_hash": "3c3e8145a236fd9f7c359dd16f6db56e",
+    "semantic_hash": "3c3e8145a236fd9f7c359dd16f6db56e"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/lyrics/gte_onnx.py": {
+    "mtime": 1780111280.6274526,
+    "ast_hash": "185ede6e32619199e37772d97789bbff",
+    "semantic_hash": "185ede6e32619199e37772d97789bbff"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/lyrics/whisper_onnx.py": {
+    "mtime": 1780111280.631453,
+    "ast_hash": "2467081571f4be2c1ce923832fd4afa3",
+    "semantic_hash": "2467081571f4be2c1ce923832fd4afa3"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/lyrics/silero_onnx.py": {
+    "mtime": 1780111280.6274526,
+    "ast_hash": "51e1aac1b25ca6a3d3f949cf31eb1fdb",
+    "semantic_hash": "51e1aac1b25ca6a3d3f949cf31eb1fdb"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/lyrics/__init__.py": {
+    "mtime": 1780111280.6274526,
+    "ast_hash": "1381165bbc80da8e97bfe0f2981efe31",
+    "semantic_hash": "1381165bbc80da8e97bfe0f2981efe31"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/CODE_OF_CONDUCT.md": {
+    "mtime": 1780111280.6234524,
+    "ast_hash": "06e6b1f98e595a52aae71cff2e85ef72",
+    "semantic_hash": "06e6b1f98e595a52aae71cff2e85ef72"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/mkdocs.yml": {
+    "mtime": 1780111280.631453,
+    "ast_hash": "1369659f25c8c1887260934a9dd3a2ce",
+    "semantic_hash": "1369659f25c8c1887260934a9dd3a2ce"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/CONTRIBUTING.md": {
+    "mtime": 1780111280.6234524,
+    "ast_hash": "8584fe52f77e851c5fefc4a8b930fd3c",
+    "semantic_hash": "8584fe52f77e851c5fefc4a8b930fd3c"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/README.md": {
+    "mtime": 1780111280.6234524,
+    "ast_hash": "466b5c9324f572a7fb76719e53369696",
+    "semantic_hash": "466b5c9324f572a7fb76719e53369696"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/test/docker-compose.yaml": {
+    "mtime": 1780111280.6674557,
+    "ast_hash": "99e82342fddfb61f0fc4989d78e23d23",
+    "semantic_hash": "99e82342fddfb61f0fc4989d78e23d23"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/test/requirements.txt": {
+    "mtime": 1780111280.6674557,
+    "ast_hash": "93a82f37602611255a481542563f5ef5",
+    "semantic_hash": "93a82f37602611255a481542563f5ef5"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/test/README.md": {
+    "mtime": 1780111280.6674557,
+    "ast_hash": "b0bc90a5b8a7c51cae2f694affcef9b1",
+    "semantic_hash": "b0bc90a5b8a7c51cae2f694affcef9b1"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/test/provider_testing_stack/docker-compose-test-audiomuse.yaml": {
+    "mtime": 1780111280.6674557,
+    "ast_hash": "e8773416c065807b3af9bb003d84b483",
+    "semantic_hash": "e8773416c065807b3af9bb003d84b483"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/test/provider_testing_stack/TEST_GUIDE.md": {
+    "mtime": 1780111280.6674557,
+    "ast_hash": "0451b8aada7e207b565574bbdbe8f856",
+    "semantic_hash": "0451b8aada7e207b565574bbdbe8f856"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/test/provider_testing_stack/docker-compose-test-providers.yaml": {
+    "mtime": 1780111280.6674557,
+    "ast_hash": "c59ce5bdfd7eaed0b39656cb0c188d1e",
+    "semantic_hash": "c59ce5bdfd7eaed0b39656cb0c188d1e"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/deployment/docker-compose.yaml": {
+    "mtime": 1780111280.6274526,
+    "ast_hash": "969be842ede0d57b05378f0a65bbf3c8",
+    "semantic_hash": "969be842ede0d57b05378f0a65bbf3c8"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/deployment/deployment.yaml": {
+    "mtime": 1780111280.6274526,
+    "ast_hash": "50664c69be88ef8143cc700a145ae29b",
+    "semantic_hash": "50664c69be88ef8143cc700a145ae29b"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/deployment/docker-compose-nvidia.yaml": {
+    "mtime": 1780111280.6274526,
+    "ast_hash": "64f31a2e0c14295a0d6ffdd939e820e6",
+    "semantic_hash": "64f31a2e0c14295a0d6ffdd939e820e6"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/deployment/test/docker-compose-nvidia-test.yaml": {
+    "mtime": 1780111280.6274526,
+    "ast_hash": "0f5b2e3f9efb5417c6f320535bdf9cc6",
+    "semantic_hash": "0f5b2e3f9efb5417c6f320535bdf9cc6"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/deployment/test/docker-compose-nvidia-worker-test.yaml": {
+    "mtime": 1780111280.6274526,
+    "ast_hash": "562cfee67811d13d57325496a069ea2e",
+    "semantic_hash": "562cfee67811d13d57325496a069ea2e"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/deployment/test/docker-compose-cpu-worker-test.yaml": {
+    "mtime": 1780111280.6274526,
+    "ast_hash": "0fbad68d6e0864072bb74af99914de85",
+    "semantic_hash": "0fbad68d6e0864072bb74af99914de85"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/deployment/deprecated/docker-compose.yaml": {
+    "mtime": 1780111280.6274526,
+    "ast_hash": "72a90ee200a0fa075b3e27be14795746",
+    "semantic_hash": "72a90ee200a0fa075b3e27be14795746"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/deployment/deprecated/docker-compose-worker_local.yaml": {
+    "mtime": 1780111280.6274526,
+    "ast_hash": "c41521394d27e8c4f0db71051bbe720a",
+    "semantic_hash": "c41521394d27e8c4f0db71051bbe720a"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/deployment/deprecated/docker-compose-nvidia-local.yaml": {
+    "mtime": 1780111280.6274526,
+    "ast_hash": "f3024335087e53966704dd4b99458c99",
+    "semantic_hash": "f3024335087e53966704dd4b99458c99"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/deployment/deprecated/docker-compose-worker-nvidia.yaml": {
+    "mtime": 1780111280.6274526,
+    "ast_hash": "14f9f05bb10c0695871a1f3eef7b86a8",
+    "semantic_hash": "14f9f05bb10c0695871a1f3eef7b86a8"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/deployment/deprecated/docker-compose_local_cpu.yaml": {
+    "mtime": 1780111280.6274526,
+    "ast_hash": "66aeb5818f08ff7602b68f27553d31ff",
+    "semantic_hash": "66aeb5818f08ff7602b68f27553d31ff"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/deployment/deprecated/docker-compose-navidrome_local_cpu.yaml": {
+    "mtime": 1780111280.6274526,
+    "ast_hash": "f1385e6edd0436ffc8e140205ddce7ae",
+    "semantic_hash": "f1385e6edd0436ffc8e140205ddce7ae"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/deployment/deprecated/docker-compose-lyrion.yaml": {
+    "mtime": 1780111280.6274526,
+    "ast_hash": "3e78c1d1613108bf54b5466a941d6472",
+    "semantic_hash": "3e78c1d1613108bf54b5466a941d6472"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/deployment/deprecated/docker-compose-worker-navidrome_local.yaml": {
+    "mtime": 1780111280.6274526,
+    "ast_hash": "75b9a01e8595745a57a14990e071e6a8",
+    "semantic_hash": "75b9a01e8595745a57a14990e071e6a8"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/deployment/deprecated/deployment.yaml": {
+    "mtime": 1780111280.6274526,
+    "ast_hash": "62fbf28b3e3b37d97dfe40e2d9a30a8f",
+    "semantic_hash": "62fbf28b3e3b37d97dfe40e2d9a30a8f"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/deployment/deprecated/docker-compose-dmr.yaml": {
+    "mtime": 1780111280.6274526,
+    "ast_hash": "fc202049727b91ee83ddf7528ff77fec",
+    "semantic_hash": "fc202049727b91ee83ddf7528ff77fec"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/deployment/deprecated/docker-compose-navidrome_local.yaml": {
+    "mtime": 1780111280.6274526,
+    "ast_hash": "66df22cf32ce893ca9778823b0841fc4",
+    "semantic_hash": "66df22cf32ce893ca9778823b0841fc4"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/deployment/deprecated/docker-compose-navidrome.yaml": {
+    "mtime": 1780111280.6274526,
+    "ast_hash": "410905be8c6f16101c75bebe6ac7700b",
+    "semantic_hash": "410905be8c6f16101c75bebe6ac7700b"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/deployment/deprecated/docker-compose-emby.yaml": {
+    "mtime": 1780111280.6274526,
+    "ast_hash": "b20edd516a8d8b5da92046b53c8dad59",
+    "semantic_hash": "b20edd516a8d8b5da92046b53c8dad59"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/deployment/deprecated/deployment-navidrome.yaml": {
+    "mtime": 1780111280.6274526,
+    "ast_hash": "09550a3c2ae2a236a9a91f37105f4f1a",
+    "semantic_hash": "09550a3c2ae2a236a9a91f37105f4f1a"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/deployment/deprecated/docker-compose-worker.yaml": {
+    "mtime": 1780111280.6274526,
+    "ast_hash": "2dd82ea76e0b032eb585a9d37998504d",
+    "semantic_hash": "2dd82ea76e0b032eb585a9d37998504d"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/deployment/deprecated/docker-compose-server.yaml": {
+    "mtime": 1780111280.6274526,
+    "ast_hash": "435d56cf0f6070662b6510b031624eba",
+    "semantic_hash": "435d56cf0f6070662b6510b031624eba"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/deployment/deprecated/docker-compose-worker_local_cpu.yaml": {
+    "mtime": 1780111280.6274526,
+    "ast_hash": "0bad4e31945869c191cb406c3cf51754",
+    "semantic_hash": "0bad4e31945869c191cb406c3cf51754"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/deployment/deprecated/deployment-lyrion.yaml": {
+    "mtime": 1780111280.6274526,
+    "ast_hash": "3e0153264e8ccb070d6e3596a4da01ce",
+    "semantic_hash": "3e0153264e8ccb070d6e3596a4da01ce"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/deployment/deprecated/docker-compose-nvidia.yaml": {
+    "mtime": 1780111280.6274526,
+    "ast_hash": "1e69a02d7b86609c22c5684359f57960",
+    "semantic_hash": "1e69a02d7b86609c22c5684359f57960"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/query/CLAMP3/requirements.txt": {
+    "mtime": 1780111280.6354532,
+    "ast_hash": "0599d5caefe9512503569d8c2e4a5b5a",
+    "semantic_hash": "0599d5caefe9512503569d8c2e4a5b5a"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/.github/dependabot.yml": {
+    "mtime": 1780111280.6234524,
+    "ast_hash": "8c7d79aabb35423e8aace805f4af9b52",
+    "semantic_hash": "8c7d79aabb35423e8aace805f4af9b52"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/.github/pull_request_template.md": {
+    "mtime": 1780111280.6234524,
+    "ast_hash": "7de7fc24e939832c03bc32dbe65b1142",
+    "semantic_hash": "7de7fc24e939832c03bc32dbe65b1142"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/.github/dependabot/nvidia/requirements.txt": {
+    "mtime": 1780111280.6234524,
+    "ast_hash": "60bbe987766460e3ba1927095cb743cf",
+    "semantic_hash": "60bbe987766460e3ba1927095cb743cf"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/.github/dependabot/cpu/requirements.txt": {
+    "mtime": 1780111280.6234524,
+    "ast_hash": "7b66ec8c129b447233319860ef729a9e",
+    "semantic_hash": "7b66ec8c129b447233319860ef729a9e"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/.github/ISSUE_TEMPLATE/feature_request.md": {
+    "mtime": 1780111280.6234524,
+    "ast_hash": "71f4fc2fcf891d4ef30ad1b40d643035",
+    "semantic_hash": "71f4fc2fcf891d4ef30ad1b40d643035"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/.github/ISSUE_TEMPLATE/general_feedback.md": {
+    "mtime": 1780111280.6234524,
+    "ast_hash": "52cd27998fbb5456c0637fab61cade62",
+    "semantic_hash": "52cd27998fbb5456c0637fab61cade62"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/.github/ISSUE_TEMPLATE/support-in-test.yml": {
+    "mtime": 1780111280.6234524,
+    "ast_hash": "49a84c0b0ccfa7c2a7cefc9175ae0324",
+    "semantic_hash": "49a84c0b0ccfa7c2a7cefc9175ae0324"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/.github/ISSUE_TEMPLATE/bug_report.md": {
+    "mtime": 1780111280.6234524,
+    "ast_hash": "1adc33f02c55b852c8c03dc996e56f35",
+    "semantic_hash": "1adc33f02c55b852c8c03dc996e56f35"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/.github/ISSUE_TEMPLATE/config.yml": {
+    "mtime": 1780111280.6234524,
+    "ast_hash": "74c7aebcc7755d1241890df4fd87c662",
+    "semantic_hash": "74c7aebcc7755d1241890df4fd87c662"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/.github/workflows.not/lint-line-endings.yml": {
+    "mtime": 1780111280.6234524,
+    "ast_hash": "6b135fcd59861836cd64e6d8693dc16b",
+    "semantic_hash": "6b135fcd59861836cd64e6d8693dc16b"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/.github/workflows.not/build-arm-intel.yml": {
+    "mtime": 1780111280.6234524,
+    "ast_hash": "3d9354c46bb9c943b892f711bb6c56a6",
+    "semantic_hash": "3d9354c46bb9c943b892f711bb6c56a6"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/.github/workflows.not/test.yml": {
+    "mtime": 1780111280.6234524,
+    "ast_hash": "01db14b42600f6531896b1fbe35f51f9",
+    "semantic_hash": "01db14b42600f6531896b1fbe35f51f9"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/.github/workflows.not/test-no-avx2.yml": {
+    "mtime": 1780111280.6234524,
+    "ast_hash": "562c39acfceb8ed2078691a400567a00",
+    "semantic_hash": "562c39acfceb8ed2078691a400567a00"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/.github/workflows.not/lint-flake8.yml": {
+    "mtime": 1780111280.6234524,
+    "ast_hash": "37efc20ab64fe9eb30988c154b2ed5d1",
+    "semantic_hash": "37efc20ab64fe9eb30988c154b2ed5d1"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/.github/workflows.not/build-noavx2.yml": {
+    "mtime": 1780111280.6234524,
+    "ast_hash": "3d3d33abe7ae351810793ba77f1064d1",
+    "semantic_hash": "3d3d33abe7ae351810793ba77f1064d1"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/.github/workflows.not/tests.yml": {
+    "mtime": 1780111280.6234524,
+    "ast_hash": "5148b210517688a791c8ab0ece98c096",
+    "semantic_hash": "5148b210517688a791c8ab0ece98c096"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/.github/workflows.not/build-nvidia.yml": {
+    "mtime": 1780111280.6234524,
+    "ast_hash": "faba616de93cd634d549fa53bb8cc84f",
+    "semantic_hash": "faba616de93cd634d549fa53bb8cc84f"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/.github/workflows.not/deploy-docs.yml": {
+    "mtime": 1780111280.6234524,
+    "ast_hash": "cfa7327844efb88d331f7e29c717b808",
+    "semantic_hash": "cfa7327844efb88d331f7e29c717b808"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/.github/workflows.not/copy-model-release.yml": {
+    "mtime": 1780111280.6234524,
+    "ast_hash": "5cc807e5eac90c19176c1ce31f8358f7",
+    "semantic_hash": "5cc807e5eac90c19176c1ce31f8358f7"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/requirements/common.txt": {
+    "mtime": 1780111280.6354532,
+    "ast_hash": "3248780886a5583d568e1b99c9f97703",
+    "semantic_hash": "3248780886a5583d568e1b99c9f97703"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/requirements/common-noavx2.txt": {
+    "mtime": 1780111280.6354532,
+    "ast_hash": "73fc2ec768c2782b1446a9dfd8300564",
+    "semantic_hash": "73fc2ec768c2782b1446a9dfd8300564"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/requirements/cpu-noavx2.txt": {
+    "mtime": 1780111280.6354532,
+    "ast_hash": "a4a93e93b1f99b0a4746bb77e72e6f71",
+    "semantic_hash": "a4a93e93b1f99b0a4746bb77e72e6f71"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/requirements/cpu.txt": {
+    "mtime": 1780111280.6354532,
+    "ast_hash": "a4a93e93b1f99b0a4746bb77e72e6f71",
+    "semantic_hash": "a4a93e93b1f99b0a4746bb77e72e6f71"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/requirements/gpu.txt": {
+    "mtime": 1780111280.6354532,
+    "ast_hash": "049d6a1240b337f4c4a59227dc48ce31",
+    "semantic_hash": "049d6a1240b337f4c4a59227dc48ce31"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/templates/clap_search.html": {
+    "mtime": 1780111280.6674557,
+    "ast_hash": "b9409b8a52b4e9aff9896369b0ea2b6c",
+    "semantic_hash": "b9409b8a52b4e9aff9896369b0ea2b6c"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/templates/path.html": {
+    "mtime": 1780111280.6674557,
+    "ast_hash": "d79989e7147cedfd4c2d92679037a1ab",
+    "semantic_hash": "d79989e7147cedfd4c2d92679037a1ab"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/templates/provider_migration.html": {
+    "mtime": 1780111280.6674557,
+    "ast_hash": "103c0c9cd54b9dbc4f0f7c92d50eeaee",
+    "semantic_hash": "103c0c9cd54b9dbc4f0f7c92d50eeaee"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/templates/dashboard.html": {
+    "mtime": 1780111280.6674557,
+    "ast_hash": "1309ab30065fc6c00cf0b6d3acab0810",
+    "semantic_hash": "1309ab30065fc6c00cf0b6d3acab0810"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/templates/login.html": {
+    "mtime": 1780111280.6674557,
+    "ast_hash": "7e5c188024ca49be04ffc1e8e37801e7",
+    "semantic_hash": "7e5c188024ca49be04ffc1e8e37801e7"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/templates/lyrics_search.html": {
+    "mtime": 1780111280.6674557,
+    "ast_hash": "932c68206d87451cb3c2b866cfc6cee0",
+    "semantic_hash": "932c68206d87451cb3c2b866cfc6cee0"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/templates/setup.html": {
+    "mtime": 1780111280.6674557,
+    "ast_hash": "d4dffe0be71589dd178da49b3e69e7b0",
+    "semantic_hash": "d4dffe0be71589dd178da49b3e69e7b0"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/templates/sonic_fingerprint.html": {
+    "mtime": 1780111280.6674557,
+    "ast_hash": "c7d3016bec380f8830adb8a961d458c0",
+    "semantic_hash": "c7d3016bec380f8830adb8a961d458c0"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/templates/chat.html": {
+    "mtime": 1780111280.6634552,
+    "ast_hash": "2167d88d48d5d66c156c60b0e02f31cd",
+    "semantic_hash": "2167d88d48d5d66c156c60b0e02f31cd"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/templates/alchemy.html": {
+    "mtime": 1780111280.6634552,
+    "ast_hash": "6a77b4c99d4a0580a15f5b3c92ad9a6d",
+    "semantic_hash": "6a77b4c99d4a0580a15f5b3c92ad9a6d"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/templates/index.html": {
+    "mtime": 1780111280.6674557,
+    "ast_hash": "a64dd4a3d4ff455af1827625af3fee15",
+    "semantic_hash": "a64dd4a3d4ff455af1827625af3fee15"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/templates/users.html": {
+    "mtime": 1780111280.6674557,
+    "ast_hash": "d21940c22fa6b5221a370304f9974f27",
+    "semantic_hash": "d21940c22fa6b5221a370304f9974f27"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/templates/sidebar_navi.html": {
+    "mtime": 1780111280.6674557,
+    "ast_hash": "80d3a0050241748bb6f566a138907e6f",
+    "semantic_hash": "80d3a0050241748bb6f566a138907e6f"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/templates/script.html": {
+    "mtime": 1780111280.6674557,
+    "ast_hash": "7b8a98c1f63b478b8726edafb98a345e",
+    "semantic_hash": "7b8a98c1f63b478b8726edafb98a345e"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/templates/waveform.html": {
+    "mtime": 1780111280.6674557,
+    "ast_hash": "08a6d6256f0a4d64fcfff76f56a3abfb",
+    "semantic_hash": "08a6d6256f0a4d64fcfff76f56a3abfb"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/templates/backup.html": {
+    "mtime": 1780111280.6634552,
+    "ast_hash": "9cd89b6758df998160ac05925c4a0ffe",
+    "semantic_hash": "9cd89b6758df998160ac05925c4a0ffe"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/templates/map.html": {
+    "mtime": 1780111280.6674557,
+    "ast_hash": "2ab1f04a2708d8fdeff35b57ac1f1b55",
+    "semantic_hash": "2ab1f04a2708d8fdeff35b57ac1f1b55"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/templates/artist_similarity.html": {
+    "mtime": 1780111280.6634552,
+    "ast_hash": "1d86791d4d5ed64b5d71d99b86a09800",
+    "semantic_hash": "1d86791d4d5ed64b5d71d99b86a09800"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/templates/cron.html": {
+    "mtime": 1780111280.6674557,
+    "ast_hash": "b2cd5809aa79479e5a26fcf8a70214c4",
+    "semantic_hash": "b2cd5809aa79479e5a26fcf8a70214c4"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/templates/cleaning.html": {
+    "mtime": 1780111280.6674557,
+    "ast_hash": "3897aa9fd96e5b0361b84f8ddcaea6ba",
+    "semantic_hash": "3897aa9fd96e5b0361b84f8ddcaea6ba"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/templates/collection.html": {
+    "mtime": 1780111280.6674557,
+    "ast_hash": "039de1fdb34e6626a0de1f7ce93be8a7",
+    "semantic_hash": "039de1fdb34e6626a0de1f7ce93be8a7"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/templates/collection_script.html": {
+    "mtime": 1780111280.6674557,
+    "ast_hash": "e22e87282e9c6bb84a6eb0bdb536a92b",
+    "semantic_hash": "e22e87282e9c6bb84a6eb0bdb536a92b"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/templates/similarity.html": {
+    "mtime": 1780111280.6674557,
+    "ast_hash": "db6beda1fe3cd5e24fa3021a4818abb9",
+    "semantic_hash": "db6beda1fe3cd5e24fa3021a4818abb9"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/templates/includes/layout.html": {
+    "mtime": 1780111280.6674557,
+    "ast_hash": "5ec750a538e9867673bf02658d62c52f",
+    "semantic_hash": "5ec750a538e9867673bf02658d62c52f"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/docs/ERROR_CODES.md": {
+    "mtime": 1780111280.6274526,
+    "ast_hash": "ed576c93f698df9e473001355c80ba8c",
+    "semantic_hash": "ed576c93f698df9e473001355c80ba8c"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/docs/FAQ.md": {
+    "mtime": 1780111280.6274526,
+    "ast_hash": "be28488bc09dca90968a70d277db4462",
+    "semantic_hash": "be28488bc09dca90968a70d277db4462"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/docs/AUTH.md": {
+    "mtime": 1780111280.6274526,
+    "ast_hash": "646b73fc80068ad4d760a6a065e9d679",
+    "semantic_hash": "646b73fc80068ad4d760a6a065e9d679"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/docs/PARAMETERS.md": {
+    "mtime": 1780111280.6274526,
+    "ast_hash": "4cefc26861a05cefa9287b94ae3cbeb9",
+    "semantic_hash": "4cefc26861a05cefa9287b94ae3cbeb9"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/docs/DEPLOYMENT.md": {
+    "mtime": 1780111280.6274526,
+    "ast_hash": "603c893eb3d2f368081f80f6b9b6e63d",
+    "semantic_hash": "603c893eb3d2f368081f80f6b9b6e63d"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/docs/ALGORITHM.md": {
+    "mtime": 1780111280.6274526,
+    "ast_hash": "f3d63211a3e22a52859f737216f234df",
+    "semantic_hash": "f3d63211a3e22a52859f737216f234df"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/docs/GPU.md": {
+    "mtime": 1780111280.6274526,
+    "ast_hash": "fbfef46b64023eb545c4630b22a34673",
+    "semantic_hash": "fbfef46b64023eb545c4630b22a34673"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/docs/ALGORITHM_DETAILS.md": {
+    "mtime": 1780111280.6274526,
+    "ast_hash": "946e265e7318bcab0b31fe933d6c48ba",
+    "semantic_hash": "946e265e7318bcab0b31fe933d6c48ba"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/docs/ARCHITECTURE.md": {
+    "mtime": 1780111280.6274526,
+    "ast_hash": "d13c62278813a669a333a8c70dfdacbb",
+    "semantic_hash": "d13c62278813a669a333a8c70dfdacbb"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/screenshot/analysis_task.png": {
+    "mtime": 1780111280.6394536,
+    "ast_hash": "d118dcf4db404afeaf39ae471788d20e",
+    "semantic_hash": "d118dcf4db404afeaf39ae471788d20e"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/screenshot/AM-AI-MAP.png": {
+    "mtime": 1780111280.6394536,
+    "ast_hash": "7ce3af8e2f2f4f1a85f4dbdbaf80a007",
+    "semantic_hash": "7ce3af8e2f2f4f1a85f4dbdbaf80a007"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/screenshot/Instant_playlist.png": {
+    "mtime": 1780111280.6394536,
+    "ast_hash": "7a8e02b0ee1c0b8d20482f153b2c8103",
+    "semantic_hash": "7a8e02b0ee1c0b8d20482f153b2c8103"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/screenshot/audiomuseai.png": {
+    "mtime": 1780111280.6394536,
+    "ast_hash": "853ec859f527888db7417474b53fff90",
+    "semantic_hash": "853ec859f527888db7417474b53fff90"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/screenshot/atlas-cloud.png": {
+    "mtime": 1780111280.6394536,
+    "ast_hash": "015ad9b0a821db739822e870b8e0e54e",
+    "semantic_hash": "015ad9b0a821db739822e870b8e0e54e"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/screenshot/clustering_task.png": {
+    "mtime": 1780111280.6394536,
+    "ast_hash": "452bda24e650c0eb1a13fdde3e42a486",
+    "semantic_hash": "452bda24e650c0eb1a13fdde3e42a486"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/test/songs/Art Flower - Art Flower - Creamy Snowflakes.mp3": {
+    "mtime": 1780111280.7194593,
+    "ast_hash": "5ee693d468db8a8cbc1115a4655f6141",
+    "semantic_hash": "5ee693d468db8a8cbc1115a4655f6141"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/test/songs/Aaron Dunn - Minuet - Notebook for Anna Magdalena.mp3": {
+    "mtime": 1780111280.675456,
+    "ast_hash": "0354cb1e4bd20aa721f2dd958096ea03",
+    "semantic_hash": "0354cb1e4bd20aa721f2dd958096ea03"
+  },
+  "/opt/opencode-workspace/AudioMuse-AI/test/songs/Michael Hawley - Sonata 'Waldstein', Op. 53 - II. Introduzione-Adagio molto.mp3": {
+    "mtime": 1780111280.7474613,
+    "ast_hash": "bfa03d4fe38c7a76066546a31b7a90bb",
+    "semantic_hash": "bfa03d4fe38c7a76066546a31b7a90bb"
+  }
+}
