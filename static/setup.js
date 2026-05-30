@@ -16,6 +16,11 @@ var serverFields = {
         {name: 'EMBY_URL', label: 'Emby URL', placeholder: 'http://your-emby-server:8096', tooltip: 'Base URL of your Emby server, including http:// or https:// and the port.'},
         {name: 'EMBY_USER_ID', label: 'Emby user ID', placeholder: 'your-user-id', tooltip: 'The Emby user whose library AudioMuse-AI will read. Find the ID in Emby under Dashboard \u2192 Users \u2192 (your user).'},
         {name: 'EMBY_TOKEN', label: 'Emby API token', placeholder: 'your-api-token', tooltip: 'API key for that Emby user. Create one in Emby under Dashboard \u2192 API Keys.'}
+    ],
+    music_assistant: [
+        {name: 'MUSIC_ASSISTANT_URL', label: 'Music Assistant URL', placeholder: 'http://your-ma-server:8095', tooltip: 'Base URL of your Music Assistant instance, including http:// or https:// and the port.'},
+        {name: 'MUSIC_ASSISTANT_API_TOKEN', label: 'Music Assistant API token', placeholder: 'your-api-token', tooltip: 'Bearer token from Music Assistant (Settings \u2192 API).'},
+        {name: 'MUSIC_ASSISTANT_MUSIC_DIR', label: 'Music directory (bind mount)', placeholder: '/music', tooltip: 'Path inside the AudioMuse-AI container where the MA music files are mounted (e.g., /music).'}
     ]
 };
 

@@ -43,7 +43,7 @@ def _ma_url():
     return (config.MUSIC_ASSISTANT_URL or "").rstrip("/")
 
 
-def _ma_request(command, args=None):
+def _ma_request(command, args=None, timeout=120):
     """POST to the MA RPC API. Returns parsed JSON list/dict, or [] on error."""
     url = _ma_url()
     if not url:
@@ -64,7 +64,7 @@ def _ma_request(command, args=None):
             json=payload,
             headers={"Authorization": f"Bearer {token}",
                      "Content-Type": "application/json"},
-            timeout=120,
+            timeout=timeout,
         )
         if resp.status_code == 200:
             return resp.json()
@@ -301,9 +301,9 @@ def create_or_replace_playlist(playlist_name, item_ids, user_creds=None):
 
 
 def delete_playlist(playlist_id):
-    """Delete a playlist by ID. Returns True on success."""
-    _ma_request(_CMD["playlist_delete"], {"item_id": playlist_id})
-    return True
+    """Delete a playlist by ID. Returns True on success, False on failure."""
+    result = _ma_request(_CMD["playlist_delete"], {"item_id": playlist_id})
+    return bool(result)
 
 
 # ---------------------------------------------------------------------------
@@ -328,7 +328,8 @@ def search_albums(query, user_creds=None, provider_type=None):
 def get_lyrics(track_id, timeout=2.5):
     """Fetch embedded lyrics for a track, if available."""
     track = _ma_request(_CMD["track_get"],
-                         {"item_id": track_id, "provider": "library"})
+                         {"item_id": track_id, "provider": "library"},
+                         timeout=timeout)
     if isinstance(track, dict):
         metadata = track.get("metadata") or {}
         return metadata.get("lyrics")

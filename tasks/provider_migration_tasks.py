@@ -585,6 +585,7 @@ _CREDS_TO_CONFIG = {
     'music_assistant': {
         'url': 'MUSIC_ASSISTANT_URL',
         'token': 'MUSIC_ASSISTANT_API_TOKEN',
+        'music_dir': 'MUSIC_ASSISTANT_MUSIC_DIR',
     },
 }
 
