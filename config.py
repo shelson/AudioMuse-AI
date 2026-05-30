@@ -2,7 +2,7 @@
 import os
 
 # --- Media Server Type ---
-MEDIASERVER_TYPE = os.environ.get("MEDIASERVER_TYPE", "jellyfin").lower() # Possible values: jellyfin, navidrome, lyrion, mpd, emby
+MEDIASERVER_TYPE = os.environ.get("MEDIASERVER_TYPE", "jellyfin").lower() # Possible values: jellyfin, navidrome, lyrion, mpd, emby, music_assistant
 
 # --- Jellyfin and DB Constants (Read from Environment Variables first) ---
 
@@ -59,11 +59,17 @@ NAVIDROME_PASSWORD = os.environ.get("NAVIDROME_PASSWORD", "") # Use the password
 # These are used only if MEDIASERVER_TYPE is "lyrion".
 LYRION_URL = os.environ.get("LYRION_URL", "")
 
+# --- Music Assistant Constants ---
+MUSIC_ASSISTANT_URL = os.environ.get("MUSIC_ASSISTANT_URL", "")
+MUSIC_ASSISTANT_API_TOKEN = os.environ.get("MUSIC_ASSISTANT_API_TOKEN", "")
+MUSIC_ASSISTANT_MUSIC_DIR = os.environ.get("MUSIC_ASSISTANT_MUSIC_DIR", "")
+
 MEDIASERVER_FIELDS_BY_TYPE = {
     'jellyfin': ['JELLYFIN_URL', 'JELLYFIN_USER_ID', 'JELLYFIN_TOKEN'],
     'navidrome': ['NAVIDROME_URL', 'NAVIDROME_USER', 'NAVIDROME_PASSWORD'],
     'lyrion': ['LYRION_URL'],
     'emby': ['EMBY_URL', 'EMBY_USER_ID', 'EMBY_TOKEN'],
+    'music_assistant': ['MUSIC_ASSISTANT_URL', 'MUSIC_ASSISTANT_API_TOKEN', 'MUSIC_ASSISTANT_MUSIC_DIR'],
 }
 
 MEDIASERVER_OBSOLETE_FIELDS_BY_TYPE = {
